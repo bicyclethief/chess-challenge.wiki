@@ -25,6 +25,15 @@ Bishop only moves diagonally, in any direction.
 Take pattern is the same.
 Can't jump.
 
+Queen
+Can move like a Rook or like a Bishop
+Takes things where it can move
+Can't jump.
+
+King
+Can move 1 space in any direction
+Can't jump
+Takes whatever it can move to
 
 Piece
 
