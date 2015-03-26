@@ -31,7 +31,7 @@ Takes things where it can move
 Can't jump.
 
 King
-Can move 1 space in any direction
+Can move 1 space in any direction, (UNLESS it is putting itself in harm's way, for real chess)
 Can't jump
 Takes whatever it can move to
 
