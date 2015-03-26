@@ -1,4 +1,4 @@
-parent class for Rook, Knight, Bishop, Queen, King, Pawn classes
+superclass for Rook, Knight, Bishop, Queen, King, Pawn classes
 
 ```ruby
 @color: 
