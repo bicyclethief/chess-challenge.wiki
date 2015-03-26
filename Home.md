@@ -9,6 +9,11 @@ Pawn:
 after 1st move of any given pawn -- 1 forward
 Take Pattern: only attacks diagonally forward 1 square
 
+Rook:
+can move forward, backward, left, or right at 90 degree angles, but can't jump over anything.
+Take pattern: anywhere it can move
+
+
 
 Piece
 
