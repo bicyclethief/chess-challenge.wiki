@@ -1,4 +1,4 @@
-superclass for Rook, Knight, Bishop, Queen, King, Pawn classes
+abstract superclass for Rook, Knight, Bishop, Queen, King, Pawn classes
 
 ```ruby
 @color: 
