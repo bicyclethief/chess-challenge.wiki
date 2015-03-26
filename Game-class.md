@@ -1,20 +1,15 @@
-@players: Array of Player objects
-@board: Board object
-#initialize(player1=nil, Player2=nil)
-#set_pieces: place pieces on board 
-#play
 
 ```ruby
-def initialize
-  @board = Board.new
-  @pieces = []
-end
-
-def setup_pieces(pos)
-    
-end
-
-def turn_one_player
-  
-end
+@players: Hash { :player1 => Player object, :player2 => Player object }
+@board: Board object
+initialize(player1=nil, Player2=nil)
+set_pieces: creates and places pieces on board 
+player_turn(Player):
+  # loop until valid user input
+  #   user inputs a Square (of piece to move)
+  #   piece_to_move = @board.get_piece_to_move(Square): return nil (if empty square or opponent's piece), return Piece
+  #   break if ! piece_to_move.nil?
+  # end loop
+  # valid_moves = piece_to_move.valid_moves
+play:
 ```
