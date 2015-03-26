@@ -1,6 +1,6 @@
 ```ruby
 @players: Array of Player objects
-@board: nest Array
+@board: nested Array
 initialize(player1=nil, player2=nil)
 set_piece(Square, Piece): place pieces on board
 out_of_bounds?(Square)
