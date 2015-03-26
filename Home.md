@@ -12,13 +12,14 @@ Team: Kenny, Vinh, Lucian
 
 | Rock Dove | Class to write | RSpec to write |
 | --------- |:--------------:| --------------:|
-| Kenny     |                |                |
+| Kenny     | Bishop         | King           |
+|           | Pawn           | Knight         |
 |           |                |                |
+| Lucian    | King           | Bishop         |
+|           | Rook           | Queen          |
 |           |                |                |
-| Lucian    |                |                |
-|           |                |                |
-|           |                |                |
-| Vinh      |                |                |
+| Vinh      | Knight         | Rook           |
+|           | Queen          | Pawn           |
 
 # Resources
 [Group Project Workflow](https://github.com/nyc-rock-doves-2015/phase-1-guide/blob/nyc/resources/how-to-submit.md#group-project-workflow)
