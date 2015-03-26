@@ -6,4 +6,7 @@ set_piece(Square, Piece): place pieces on board
 out_of_bounds?(Square)
 empty?(Square)
 get_square_content(Square): return nil if empty; return Piece if not empty
+
+# get_piece_to_move called Game
+get_piece_to_move(Square, Player): return nil (if empty or opponent's piece) or Piece
 ```
