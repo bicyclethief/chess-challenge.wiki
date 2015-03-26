@@ -2,13 +2,20 @@ Team: Kenny, Vinh, Lucian
 
 [General Chess Notes](General Chess Notes)
 
-Piece
+## Piece
 
-Game
+## Game
+* @players: Array of Player objects
+* @board: Board object
+* #initialize(player1=nil, Player2=nil)
+* #set_pieces: place pieces on board
+* 
 
-Board
+* #play
+** 
+## Board
 
-Player
+## Player
 
 
 notes:
