@@ -1,6 +1,6 @@
 Team: Kenny, Vinh, Lucian
 
-[General Chess Notes]()
+[General Chess Notes](General Chess Notes)
 
 Piece
 
