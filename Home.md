@@ -15,8 +15,8 @@ Team: Kenny, Vinh, Lucian
 | Kenny     | Bishop         | King           |
 |           | Pawn           | Knight         |
 |           |                |                |
-| Lucian    | King           | Bishop         |
-|           | Rook           | Queen          |
+| Lucian    | King (DONE)    | Bishop         |
+|           | Rook (DONE)    | Queen          |
 |           |                |                |
 | Vinh      | Knight         | Rook           |
 |           | Queen          | Pawn           |
