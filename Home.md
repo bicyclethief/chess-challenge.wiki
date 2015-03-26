@@ -20,3 +20,5 @@ Team: Kenny, Vinh, Lucian
 |           |                |                |
 | Vinh      |                |                |
 
+# Resources
+[Group Project Workflow](https://github.com/nyc-rock-doves-2015/phase-1-guide/blob/nyc/resources/how-to-submit.md#group-project-workflow)
