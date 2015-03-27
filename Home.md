@@ -12,14 +12,14 @@
 
 | Rock Dove | Class to write | RSpec to write |
 | --------- |:--------------:| --------------:|
-| Kenny     | Bishop         | King           |
+| Kenny     | Bishop         | Rook           |
 |           | Pawn           | Knight         |
-|           | Queen          | Rook           |
+|           | Queen          |                |
 |           |                |                |
-| Lucian    | King (DONE)    | Bishop         |
+| Lucian    | King (DONE)    | Bishop (WRITTEN)|
 |           | Rook (DONE)    | Queen          |
-|           | Knight         | Pawn           |
-|           |                |
+|           | Knight (DONE)  | Pawn           |
+|           |                | King
 | Vinh      | Board          |                |
 |           | Game           |                |
 
