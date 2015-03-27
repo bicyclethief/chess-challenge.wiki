@@ -1,3 +1,4 @@
+Lucian has transferred the below notes & some implementation into the class:
 
 ```ruby
 @players: Hash { :player1 => Player object, :player2 => Player object }
