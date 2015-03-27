@@ -1,5 +1,5 @@
 ```ruby
-@players: Array of Player objects
+@players: Array of Player objects (Right now this is stored in Game. Which is it???)
 @board: nested Array
 initialize(player1=nil, player2=nil)
 set_piece(Square, Piece): place pieces on board
