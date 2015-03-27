@@ -14,12 +14,14 @@ Team: Kenny, Vinh, Lucian
 | --------- |:--------------:| --------------:|
 | Kenny     | Bishop         | King           |
 |           | Pawn           | Knight         |
+|           | Queen          | Rook           |
 |           |                |                |
 | Lucian    | King (DONE)    | Bishop         |
 |           | Rook (DONE)    | Queen          |
-|           |                |                |
-| Vinh      | Knight         | Rook           |
-|           | Queen          | Pawn           |
+|           | Knight         | Pawn           |
+|           |                |
+| Vinh      | Board          |                |
+|           | Game           |                |
 
 # Resources
 [Group Project Workflow](https://github.com/nyc-rock-doves-2015/phase-1-guide/blob/nyc/resources/how-to-submit.md#group-project-workflow)
