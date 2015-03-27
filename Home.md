@@ -1,4 +1,4 @@
-# Team: Kenny, Vinh, Lucian
+## Team: Kenny, Vinh, Lucian
 
 * [General Chess Notes](General Chess Notes)
 * [Game class](Game class)
