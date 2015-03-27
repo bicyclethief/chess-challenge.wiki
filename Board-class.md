@@ -2,7 +2,7 @@
 @players: Array of Player objects (Right now all this player information is stored in Game. Which is it???)
 @board: nested Array
 initialize(player1=nil, player2=nil)
-set_piece(Square, Piece): place pieces on board
+place_piece(Square, Piece): place pieces on board
 out_of_bounds?(Square)
 get_square_content(Square): return nil if empty; return Piece if not empty
 
