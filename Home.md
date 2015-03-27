@@ -4,9 +4,9 @@
 * [Game class](Game class)
 * [Board class](Board class)
 * [Piece class](Piece class)
+* [Player class](Player class)
 * [Square class](Square class)
 * [Coordinate class](Coordinate class)
-* [Player class](Player class)
 * [Notation module](Notation module)
 
 
