@@ -17,7 +17,7 @@
 |           | Queen          | Pawn           |
 |           |                |                |
 | Lucian    | King (DONE)    | Bishop (WRITTEN)|
-|           | Rook (DONE)    | Rook            |
+|           | Rook (DONE)    | Rook (DONE & PASSING) |
 |           | Knight (DONE)  | King (DONE & PASSING) |
 |           |                | 
 | Vinh      | Board          |                |
