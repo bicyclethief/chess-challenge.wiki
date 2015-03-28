@@ -12,9 +12,9 @@
 
 | Rock Dove | Class to write | RSpec to write |
 | --------- |:--------------:| --------------:|
-| Kenny     |                | Queen          |
-|           | Pawn           | Knight         |
-|           | Queen          | Pawn           |
+| Kenny     | Pawn           | Queen          |
+|           |                | Knight         |
+|           |                | Pawn           |
 |           |                |                |
 | Lucian    | King (DONE)    | Bishop (WRITTEN)|
 |           | Rook (DONE)    | Rook (DONE & PASSING, except Out of Bounds) |
