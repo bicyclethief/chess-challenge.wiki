@@ -19,8 +19,8 @@
 | Lucian    | King (DONE)    | Bishop (WRITTEN)|
 |           | Rook (DONE)    | Rook (DONE & PASSING, except Out of Bounds) |
 |           | Knight (DONE)  | King (DONE & PASSING) |
-|           | Bishop                          | 
-|           | Queen          |                |
+|           | Bishop (DONE)                         | 
+|           | Queen (DONE)   |                |
 |           |                |                |
 | Vinh      | Board          |                |
 |           | Game           |                |
