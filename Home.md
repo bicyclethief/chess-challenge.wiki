@@ -16,7 +16,7 @@
 |           |                | Knight         |
 |           |                | Pawn           |
 |           |                |                |
-| Lucian    | King (DONE)    | Bishop (WRITTEN)|
+| Lucian    | King (DONE)    | Bishop (DONE & PASSING)|
 |           | Rook (DONE)    | Rook (DONE & PASSING, except Out of Bounds) |
 |           | Knight (DONE)  | King (DONE & PASSING -- need to add avoid_checkmate tests) |
 |           | Bishop (DONE)                         | 
