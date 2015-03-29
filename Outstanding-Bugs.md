@@ -1,4 +1,4 @@
-## Knight crashing
+~~## Knight crashing~~
 How to replicate:
 ```
 1. g1
