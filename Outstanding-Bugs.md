@@ -1,0 +1,14 @@
+## Knight crashing.
+How to replicate:
+1. g1
+
+## Bishop legal moves incorrect ("moves for white bishop f1: e2, d3, c4, b5, a6, h7")
+How to replicate:
+1. e2-e4 e7-e5
+2. f1
+
+## King legal moves incorrect ("moves for white king e2: e3, e1")
+How to replicate:
+1. e2-e4 e7-e5
+2. e1-e2 e8-e7
+3. e2
