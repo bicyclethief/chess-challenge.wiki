@@ -1,5 +1,7 @@
 ## Team: Kenny, Vinh, Lucian
 
+# [Outstanding Bugs](Outstanding Bugs)
+
 * [General Chess Notes](General Chess Notes)
 * [Game class](Game class)
 * [Board class](Board class)
