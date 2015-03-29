@@ -16,7 +16,7 @@ How to replicate:
 1. e2-e4 c7-c5
 2. e1-e2 d8
 
-## King legal moves incorrect ("moves for white king e2: e3, e1")
+## King legal moves incorrect ("moves for white king e2: e3, e1"): FIXED
 How to replicate:
 ```
 1. e2-e4 e7-e5
