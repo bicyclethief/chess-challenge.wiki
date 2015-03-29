@@ -23,7 +23,7 @@
 | Lucian    | King (DONE)    | Bishop (DONE & PASSING)|
 |           | Rook (DONE)    | Rook (DONE & PASSING) |
 |           | Knight (DONE)  | King (DONE & PASSING -- need to add avoid_checkmate tests) |
-|           | Bishop (DONE)  |  Queen                   | 
+|           | Bishop (DONE)  | Queen (DONE & PASSING)  | 
 |           | Queen (DONE)   | Pawn (DONE & PASSING)   |
 |           |                |                |
 | Vinh      | Board          |                |
