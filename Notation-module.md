@@ -5,7 +5,7 @@ LETTERS = ('a'..'h').to_a
 RANK_TO_INDEX = { 8 => 0, 7 => 1, 6 => 2, 5 => 3, 4 => 4, 3 => 5, 2 => 6, 1 => 7 }
 INDEX_TO_RANK = [8, 7, 6, 5, 4, 3, 2, 1]
 
-to_chess_notation(Coordinate): returns Square object
-to_grid_notation(Square): returns Coordinate object
+self.to_chess_notation(Coordinate): returns Square object
+self.to_grid_notation(Square): returns Coordinate object
 ```
 
