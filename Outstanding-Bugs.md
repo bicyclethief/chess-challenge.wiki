@@ -27,7 +27,7 @@ How to replicate:
 3. e2
 ```
 
-## Pawn legal moves do not include capture
+## Pawn legal moves do not include capture (FIXED)
 How to replicate:
 ```
 1. e2-e4 f7-f5
