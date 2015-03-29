@@ -1,16 +1,11 @@
-Lucian has transferred the below notes & some implementation into the class:
-
 ```ruby
-@players: Hash { :player1 => Player object, :player2 => Player object }
+@players: array
 @board: Board object
-initialize(args)
-set_all_pieces: creates and places pieces on board in the starting position
-player_turn(Player):
-  # loop until valid user input
-  #   user inputs a Square (of piece to move)
-  #   piece_to_move = @board.get_piece_to_move(Square, Player): return nil (if empty square or opponent's piece), return Piece
-  #   break if ! piece_to_move.nil?
-  # end loop
-  # valid_moves = piece_to_move.valid_moves
-play:
+initialize(args) (@players, @board, @view, @moves)
+play: plays the game, alternating between players, until checkmate / stalemate
+get_opponent?(player): returns true if the piece is the opponents
+place_pieces: creates and places pieces on board in the starting position
+player_turn(player, opponent): loops through an iteration of a player's turn 
+players_own_piece?(player, piece): returns true if the piece's color matches the given piece color
+in_legal_moves?(destination_square, legal_moves): returns true if a given square is a legal move
 ```
