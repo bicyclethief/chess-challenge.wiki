@@ -4,7 +4,7 @@ How to replicate:
 1. g1
 ```
 
-## Bishop legal moves incorrect ("moves for white bishop f1: e2, d3, c4, b5, a6, h7")
+## Bishop legal moves incorrect ("moves for white bishop f1: e2, d3, c4, b5, a6, h7"): FIXED
 How to replicate:
 ```
 1. e2-e4 e7-e5
