@@ -23,3 +23,9 @@ How to replicate:
 2. e1-e2 e8-e7
 3. e2
 ```
+
+# Pawn legal moves does not include capture
+How to replicate:
+```
+1. e2-e4 f7-f5
+2. e1-e2 f5
