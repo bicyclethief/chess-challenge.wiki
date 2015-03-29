@@ -1,1 +1,1 @@
-Player class stuff here
+initialize(name = nil, piece = nil)
