@@ -1,4 +1,4 @@
-## Pawn promotion isn't updating the view correctly & capture logic is being initiated.
+## Pawn promotion isn't updating the view correctly & capture logic is being initiated. (FIXED)
 
 b1-a3
 h7-h5
