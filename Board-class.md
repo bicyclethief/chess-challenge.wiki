@@ -11,4 +11,6 @@ checkmate?: checks for any legal moves by the king, and other pieces legal moves
 stalemate?: checks for any legal moves by the king or other pieces when the king is not in check
 at(square): private method that finds what is at a square
 set(square, piece): private method that sets the piece on the board, gets called by place_piece
+promote(square, player, origin_piece, new_piece): changes pawn to a selected piece when it reaches the end of the board
+
 ```
