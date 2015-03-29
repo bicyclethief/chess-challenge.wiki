@@ -11,7 +11,7 @@ How to replicate:
 2. f1
 ```
 
-## Queen crash -- Lucian is working on it.
+## Queen crash (FIXED)
 How to replicate:
 1. e2-e4 c7-c5
 2. e1-e2 d8
