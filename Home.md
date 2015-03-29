@@ -16,15 +16,15 @@
 
 | Rock Dove | Class to write | RSpec to write |
 | --------- |:--------------:| --------------:|
-| Kenny     | Pawn           | Queen          |
-|           |                | Knight         |
-|           |                | Pawn           |
+| Kenny     | Pawn           | Knight         |
+|           |                |                |
+|           |                |                |
 |           |                |                |
 | Lucian    | King (DONE)    | Bishop (DONE & PASSING)|
 |           | Rook (DONE)    | Rook (DONE & PASSING) |
 |           | Knight (DONE)  | King (DONE & PASSING -- need to add avoid_checkmate tests) |
-|           | Bishop (DONE)                         | 
-|           | Queen (DONE)   |                |
+|           | Bishop (DONE)    Queen                   | 
+|           | Queen (DONE)   | Pawn (DONE & PASSING)   |
 |           |                |                |
 | Vinh      | Board          |                |
 |           | Game           |                |
