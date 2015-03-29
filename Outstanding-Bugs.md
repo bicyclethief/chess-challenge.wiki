@@ -1,3 +1,6 @@
+## User Input Doesn't Accept Capital Letters
+Need to run .downcase on user inputs of squares
+
 ## Knight crashing (FIXED)
 How to replicate:
 ```
