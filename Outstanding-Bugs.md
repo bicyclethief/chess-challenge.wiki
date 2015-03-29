@@ -11,7 +11,7 @@ How to replicate:
 2. f1
 ```
 
-## Queen crash (FIXED)
+## Queen crash (FIXED by Lucian -- see Queen, Rook, Bishop, and Piece for DRY refactoring. Queen now passes RSPEC. Vinh -- do you want to use Piece's new diagonal_checker on King?)
 How to replicate:
 1. e2-e4 c7-c5
 2. e1-e2 d8
